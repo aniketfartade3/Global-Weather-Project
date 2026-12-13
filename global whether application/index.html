@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<img src="logo.png.jpeg" alt="Global Weather Logo" class="logo">
+
+<div class="container">
+
+    <h1>🌤 Global Weather</h1>
+    <p>Check Weather of Any City</p>
+
+    <form id="searchForm">
+        <input type="text" id="cityInput" placeholder="Enter City or Village Name">
+
+        <button type="submit" id="searchBtn">
+            Search
+        </button>
+        <button onclick="getLiveLocation()">
+    📍 Use My Live Location
+</button>
+    </form>
+
+    <p id="message"></p>
+
+    <div class="weather-card" id="weatherCard" hidden>
+
+        <h2 id="cityName"></h2>
+        <p id="country"></p>
+        <p id="date"></p>
+
+        <img id="weatherIcon" src="" alt="Weather">
+
+        <h1><span id="temperature"></span>°C</h1>
+
+        <p id="description"></p>
+        <p id="feelsLike"></p>
+
+        <div class="details">
+
+            <div>
+                💧
+                <h3>Humidity</h3>
+                <p id="humidity"></p>
+            </div>
+
+            <div>
+                💨
+                <h3>Wind Speed</h3>
+                <p id="wind"></p>
+            </div>
+            <div class="detail">
+    <h3>🌅 Sunrise</h3>
+    <p id="sunrise">--:--</p>
+</div>
+
+<div class="detail">
+    <h3>🌇 Sunset</h3>
+    <p id="sunset">--:--</p>
+</div>
+
+            <div>
+                🌡
+                <h3>Pressure</h3>
+                <p id="pressure"></p>
+            </div>
+
+            <div>
+                🌡️
+                <h3>Min Temperature</h3>
+                <p id="minTemp"></p>
+            </div>
+
+            <div>
+                🔥
+                <h3>Max Temperature</h3>
+                <p id="maxTemp"></p>
+            </div>
+
+        </div>
+    </div>
+<div class="forecast-section">
+    <h2>5 Days Weather Forecast</h2>
+    <div id="forecastContainer" class="forecast-container"></div>
+</div>
+    <footer>
+        <p>Global Weather Forecast Application</p>
+        <p>Powered by OpenWeatherMap</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
