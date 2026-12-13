@@ -1,0 +1,5 @@
+# Static HTML/CSS/JS site: no framework, package manager or build step.
+# The site's files live in the "global whether application" folder, so it is published as-is.
+[build]
+  publish = "global whether application"
+  command = ""
